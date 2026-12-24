@@ -32,6 +32,8 @@ The release APK is signed if `~/.android-keys/bank-shot.properties` exists (`sto
 
 `GameTest` runs the rules without Android: it replays a known solution for every level (found by a search over every angle and power) to prove each one can be cleared in par, checks that a shot plays out identically however the frames are split, and checks that wild one-shot attempts almost never clear a level. `ScreenshotTest` uses Robolectric to drive the real screen off-device and writes PNGs to `app/build/screenshots/`.
 
+`tools/Lab.java` is the level-design helper (not part of the app): it draws each level and runs the search that finds the solutions and sets each level's par.
+
 ## Licence
 
 GNU General Public License v3.0. See [LICENSE](LICENSE).
