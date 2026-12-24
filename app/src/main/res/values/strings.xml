@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bank Shot</string>
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="sound_off">Turn sound off</string>
+    <string name="sound_on">Turn sound on</string>
+    <string name="game_description">Game area. Drag back from the ball and let go to shoot.</string>
+    <string name="title_1">BANK</string>
+    <string name="title_2">SHOT</string>
+    <string name="tagline_1">Plan the bounce. Hit every target.</string>
+    <string name="tagline_2">The same aim always gives the same shot.</string>
+    <string name="tap_to_play">Tap to play</string>
+    <string name="choose_level">Choose a level</string>
+    <string name="stars_of">%1$d of %2$d</string>
+    <string name="back">Back</string>
+    <string name="level_n">Level %1$d</string>
+    <string name="targets_left">%1$d of %2$d targets left</string>
+    <string name="levels">Levels</string>
+    <string name="retry">Retry</string>
+    <string name="next">Next</string>
+    <string name="in_n">in %1$d</string>
+    <string name="cleared">Cleared!</string>
+    <string name="out_of_shots">Out of shots</string>
+    <plurals name="cleared_in">
+        <item quantity="one">In %1$d shot</item>
+        <item quantity="other">In %1$d shots</item>
+    </plurals>
+    <string name="three_stars_in">Three stars takes %1$d</string>
+    <string name="perfect">Perfect</string>
+    <string name="hit_of">Hit %1$d of %2$d targets</string>
+    <string name="same_every_time_1">Every shot plays the same each time,</string>
+    <string name="same_every_time_2">so try the angle again and adjust.</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>A game of aim and judgment. Drag back from the ball to aim and set the power, then let go. The ball bounces off walls at true angles. Hit every target within the shot limit; fewer shots win more stars. Nothing is random: the same shot always plays out the same way.<br><br><a href="https://github.com/solutions418/bank-shot">github.com/solutions418/bank-shot</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no network access.]]></string>
+</resources>

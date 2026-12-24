@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A ball banked off a wall into a target: the dotted path shows the bounce. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF9DB2D8"
+        android:strokeWidth="4.0"
+        android:strokeLineCap="round"
+        android:pathData="M38,34 L70,34" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD7E2F7"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M38,34 L70,34" />
+    <path
+        android:fillColor="#333FE0C5"
+        android:pathData="M58.50,68.00 a9.50,9.50 0 1,0 19.00,0 a9.50,9.50 0 1,0 -19.00,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3FE0C5"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M61.80,68.00 a6.20,6.20 0 1,0 12.40,0 a6.20,6.20 0 1,0 -12.40,0" />
+    <path
+        android:fillColor="#FFB8FFF1"
+        android:pathData="M68.00,65.10 L70.90,68.00 L68.00,70.90 L65.10,68.00 Z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M41.95,61.29 a1.40,1.40 0 1,0 2.80,0 a1.40,1.40 0 1,0 -2.80,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M43.91,57.45 a1.37,1.37 0 1,0 2.73,0 a1.37,1.37 0 1,0 -2.73,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M45.87,53.60 a1.33,1.33 0 1,0 2.67,0 a1.33,1.33 0 1,0 -2.67,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M47.82,49.75 a1.30,1.30 0 1,0 2.60,0 a1.30,1.30 0 1,0 -2.60,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M49.78,45.91 a1.27,1.27 0 1,0 2.53,0 a1.27,1.27 0 1,0 -2.53,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M51.74,42.06 a1.23,1.23 0 1,0 2.47,0 a1.23,1.23 0 1,0 -2.47,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M54.14,42.68 a1.20,1.20 0 1,0 2.40,0 a1.20,1.20 0 1,0 -2.40,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M56.10,46.53 a1.17,1.17 0 1,0 2.33,0 a1.17,1.17 0 1,0 -2.33,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M58.05,50.38 a1.13,1.13 0 1,0 2.27,0 a1.13,1.13 0 1,0 -2.27,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M60.01,54.22 a1.10,1.10 0 1,0 2.20,0 a1.10,1.10 0 1,0 -2.20,0" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M61.97,58.07 a1.07,1.07 0 1,0 2.13,0 a1.07,1.07 0 1,0 -2.13,0" />
+    <path
+        android:fillColor="#40FFE2B0"
+        android:pathData="M32.50,68.00 a7.50,7.50 0 1,0 15.00,0 a7.50,7.50 0 1,0 -15.00,0" />
+    <path
+        android:fillColor="#FFFFF8EC"
+        android:pathData="M35.20,68.00 a4.80,4.80 0 1,0 9.60,0 a4.80,4.80 0 1,0 -9.60,0" />
+</vector>

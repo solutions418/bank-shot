@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- speaker crossed out -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFB0BEC5"
+        android:pathData="M3,9v6h4l5,5V4L7,9H3z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFB0BEC5"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M15.5,9.5l5,5M20.5,9.5l-5,5" />
+</vector>
